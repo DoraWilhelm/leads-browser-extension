@@ -1,19 +1,21 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+# Leads Browser Extension
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+Eine schlanke Browser-Erweiterung auf Basis von Vanilla JavaScript, HTML und CSS, mit der sich relevante URLs direkt aus dem aktiven Tab oder über ein Eingabefeld speichern und verwalten lassen.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could go further with one of our advanced courses 🚀
+## Funktionen
+- Manuelles Speichern von URLs über ein Eingabefeld
+- Direktes Speichern der URL des aktuell geöffneten Browser-Tabs (`chrome.tabs.query`)
+- Persistente Speicherung im Browser (`localStorage`)
+- Übersichtliche Linkliste mit Öffnen in neuem Tab und komplettem Zurücksetzen per Doppelklick
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+## Tech Stack
+- Vanilla JavaScript (ES6+), HTML5, CSS3
+- Chrome Extensions API (`manifest.json`), Vite
 
-Happy Coding!
+## Lokale Nutzung (Chromium-basierte Browser)
+1. Repository klonen oder herunterladen.
+2. In Chrome / Edge `chrome://extensions` öffnen und den **Entwicklermodus** aktivieren.
+3. Über **„Entpackte Erweiterung laden“** den Projektordner auswählen.
+
+## Kontext
+Entstanden im Rahmen meiner Weiterbildung über den Scrimba Fullstack-Kurs zur Vertiefung von DOM-Manipulation, Browser-APIs und sauberem Vanilla JavaScript.
